@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Support AI</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="chat-container">
+
+    <header>
+        <h1>🤖 Customer Support AI</h1>
+        <p>Intelligent Customer Assistance</p>
+    </header>
+
+    <div class="chat-box" id="chatBox">
+        <div class="message bot">
+            Hello! 👋 Welcome to customer support.
+            How can I help you today?
+        </div>
+    </div>
+
+    <div class="quick-actions">
+        <button onclick="quickMessage('Where is my order A1001?')">
+            Track Order
+        </button>
+
+        <button onclick="quickMessage('What is your refund policy?')">
+            Refund Policy
+        </button>
+
+        <button onclick="quickMessage('I was charged twice')">
+            Billing Issue
+        </button>
+
+        <button onclick="quickMessage('How long does delivery take?')">
+            Delivery
+        </button>
+    </div>
+
+    <form class="input-area" id="chatForm">
+        <input
+            type="text"
+            id="userInput"
+            placeholder="Type your message..."
+            autocomplete="off"
+            maxlength="2000"
+            required
+        >
+        <button type="submit" id="sendButton">Send</button>
+    </form>
+
+    <footer>
+        Powered by FastAPI, LangChain, LangGraph & Groq
+    </footer>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
